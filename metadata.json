@@ -1,0 +1,9 @@
+{
+  "name": "Copy of STAT'U - Polynesian Dating App ",
+  "description": "The premier dating app connecting Pacific Islanders worldwide. Find your Mana match.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
